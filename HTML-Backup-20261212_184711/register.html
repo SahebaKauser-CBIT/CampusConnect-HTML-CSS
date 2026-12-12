@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Register as a student on CampusConnect.">
+    <title>CampusConnect | Student Registration</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Registration</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="internships.html">Internships</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>Create Your Student Profile</h2>
+
+            <p>
+                Enter your information in the registration
+                form below.
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="fullname">Full Name:</label>
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            required
+                            minlength="3">
+                    </p>
+
+                    <p>
+                        <label for="student-email">Email:</label>
+                        <input
+                            type="email"
+                            id="student-email"
+                            name="email"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone Number:</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            pattern="[0-9]{10}"
+                            placeholder="10-digit number"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="dob">Date of Birth:</label>
+                        <input
+                            type="date"
+                            id="dob"
+                            name="dob"
+                            required>
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Academic Information</legend>
+
+                    <p>
+                        <label for="department">Department:</label>
+
+                        <select
+                            id="department"
+                            name="department"
+                            required>
+
+                            <option value="">Select Department</option>
+                            <option value="cse">Computer Science</option>
+                            <option value="it">Information Technology</option>
+                            <option value="ece">Electronics</option>
+                            <option value="eee">Electrical Engineering</option>
+
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="year">Current Year:</label>
+
+                        <select id="year" name="year" required>
+                            <option value="">Select Year</option>
+                            <option value="1">First Year</option>
+                            <option value="2">Second Year</option>
+                            <option value="3">Third Year</option>
+                            <option value="4">Fourth Year</option>
+                        </select>
+                    </p>
+
+                    <p>Gender (Optional):</p>
+
+                    <input
+                        type="radio"
+                        id="male"
+                        name="gender"
+                        value="male">
+
+                    <label for="male">Male</label>
+
+                    <input
+                        type="radio"
+                        id="female"
+                        name="gender"
+                        value="female">
+
+                    <label for="female">Female</label>
+
+                    <input
+                        type="radio"
+                        id="other"
+                        name="gender"
+                        value="other">
+
+                    <label for="other">Other</label>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Areas of Interest</legend>
+
+                    <input
+                        type="checkbox"
+                        id="web"
+                        name="interests"
+                        value="web-development">
+
+                    <label for="web">Web Development</label>
+
+                    <br>
+
+                    <input
+                        type="checkbox"
+                        id="python"
+                        name="interests"
+                        value="python">
+
+                    <label for="python">Python</label>
+
+                    <br>
+
+                    <input
+                        type="checkbox"
+                        id="ai"
+                        name="interests"
+                        value="artificial-intelligence">
+
+                    <label for="ai">Artificial Intelligence</label>
+
+                    <br>
+
+                    <input
+                        type="checkbox"
+                        id="data"
+                        name="interests"
+                        value="data-science">
+
+                    <label for="data">Data Science</label>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Account Details</legend>
+
+                    <p>
+                        <label for="password">Create Password:</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            minlength="8"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="confirm-password">
+                            Confirm Password:
+                        </label>
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm-password"
+                            minlength="8"
+                            required>
+                    </p>
+
+                </fieldset>
+
+                <p>
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        name="terms"
+                        value="accepted"
+                        required>
+
+                    <label for="terms">
+                        I agree to the registration terms.
+                    </label>
+                </p>
+
+                <button type="submit">Register Now</button>
+
+                <button type="reset">Reset Form</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 CampusConnect. All Rights Reserved.</p>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Create your CampusConnect student profile and explore academic and career opportunities.">
+    <title>CampusConnect | Student Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <h1>CampusConnect</h1>
+        <p>Explore. Learn. Grow.</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="internships.html">Internships</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2>Join the CampusConnect Community</h2>
+
+            <p>
+                Create your student profile and take the
+                first step towards academic growth,
+                technical learning and career opportunities.
+            </p>
+
+            <a href="#registration-form" class="hero-button">
+                Create Your Profile
+            </a>
+        </section>
+
+        <!-- Registration Introduction -->
+        <section>
+            <h2>Student Registration</h2>
+
+            <p>
+                Complete the form below with accurate information
+                to create your student profile.
+                Fields marked with * are mandatory.
+            </p>
+        </section>
+
+        <!-- Registration Form -->
+        <section id="registration-form">
+
+            <h2>Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <!-- Personal Information -->
+                <fieldset>
+                    <legend>01. Personal Information</legend>
+
+                    <p>
+                        <label for="fullname">Full Name *</label>
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Enter your full name"
+                            minlength="3"
+                            maxlength="60"
+                            autocomplete="name"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="student-email">Email Address *</label>
+                        <input
+                            type="email"
+                            id="student-email"
+                            name="email"
+                            placeholder="example@email.com"
+                            autocomplete="email"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone Number *</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            pattern="[0-9]{10}"
+                            placeholder="Enter 10-digit mobile number"
+                            autocomplete="tel"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="dob">Date of Birth *</label>
+                        <input
+                            type="date"
+                            id="dob"
+                            name="dob"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="city">City</label>
+                        <input
+                            type="text"
+                            id="city"
+                            name="city"
+                            placeholder="Enter your city"
+                            autocomplete="address-level2">
+                    </p>
+
+                </fieldset>
+
+                <!-- Academic Information -->
+                <fieldset>
+                    <legend>02. Academic Information</legend>
+
+                    <p>
+                        <label for="college">College Name *</label>
+                        <input
+                            type="text"
+                            id="college"
+                            name="college"
+                            placeholder="Enter your college name"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="department">Department *</label>
+
+                        <select id="department" name="department" required>
+                            <option value="">Select Department</option>
+                            <option value="cse">Computer Science Engineering</option>
+                            <option value="it">Information Technology</option>
+                            <option value="ece">Electronics and Communication</option>
+                            <option value="eee">Electrical Engineering</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="year">Current Academic Year *</label>
+
+                        <select id="year" name="year" required>
+                            <option value="">Select Year</option>
+                            <option value="1">First Year</option>
+                            <option value="2">Second Year</option>
+                            <option value="3">Third Year</option>
+                            <option value="4">Fourth Year</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="rollnumber">Student ID / Roll Number</label>
+                        <input
+                            type="text"
+                            id="rollnumber"
+                            name="rollnumber"
+                            placeholder="Enter your student ID">
+                    </p>
+
+                    <p>
+                        <label for="degree">Degree / Programme</label>
+
+                        <select id="degree" name="degree">
+                            <option value="">Select Programme</option>
+                            <option value="be">B.E.</option>
+                            <option value="btech">B.Tech</option>
+                            <option value="bsc">B.Sc</option>
+                            <option value="diploma">Diploma</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                </fieldset>
+
+                <!-- Gender -->
+                <fieldset>
+                    <legend>03. Additional Information</legend>
+
+                    <p>Gender (Optional)</p>
+
+                    <p>
+                        <input
+                            type="radio"
+                            id="male"
+                            name="gender"
+                            value="male">
+
+                        <label for="male">Male</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="radio"
+                            id="female"
+                            name="gender"
+                            value="female">
+
+                        <label for="female">Female</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="radio"
+                            id="other"
+                            name="gender"
+                            value="other">
+
+                        <label for="other">Other</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="radio"
+                            id="prefer-not-to-say"
+                            name="gender"
+                            value="prefer-not-to-say">
+
+                        <label for="prefer-not-to-say">
+                            Prefer not to say
+                        </label>
+                    </p>
+
+                </fieldset>
+
+                <!-- Interests -->
+                <fieldset>
+                    <legend>04. Technical Interests</legend>
+
+                    <p>Select the areas you are interested in:</p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="web"
+                            name="interests"
+                            value="web-development">
+
+                        <label for="web">Web Development</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="python"
+                            name="interests"
+                            value="python">
+
+                        <label for="python">Python Programming</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="java"
+                            name="interests"
+                            value="java">
+
+                        <label for="java">Java Programming</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="ai"
+                            name="interests"
+                            value="artificial-intelligence">
+
+                        <label for="ai">Artificial Intelligence</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="data"
+                            name="interests"
+                            value="data-science">
+
+                        <label for="data">Data Science</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="cybersecurity"
+                            name="interests"
+                            value="cybersecurity">
+
+                        <label for="cybersecurity">Cybersecurity</label>
+                    </p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="cloud"
+                            name="interests"
+                            value="cloud-computing">
+
+                        <label for="cloud">Cloud Computing</label>
+                    </p>
+
+                </fieldset>
+
+                <!-- Career Interests -->
+                <fieldset>
+                    <legend>05. Career Interests</legend>
+
+                    <p>
+                        <label for="career">Preferred Career Path</label>
+
+                        <select id="career" name="career">
+                            <option value="">Select Career Interest</option>
+                            <option value="frontend">Frontend Developer</option>
+                            <option value="backend">Backend Developer</option>
+                            <option value="fullstack">Full-Stack Developer</option>
+                            <option value="software">Software Engineer</option>
+                            <option value="data">Data Analyst</option>
+                            <option value="ai">AI / ML Engineer</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="goals">Career Goals</label>
+
+                        <textarea
+                            id="goals"
+                            name="goals"
+                            rows="4"
+                            maxlength="500"
+                            placeholder="Tell us about your learning and career goals..."></textarea>
+                    </p>
+
+                </fieldset>
+
+                <!-- Account Details -->
+                <fieldset>
+                    <legend>06. Account Details</legend>
+
+                    <p>
+                        <label for="password">Create Password *</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            minlength="8"
+                            autocomplete="new-password"
+                            placeholder="Minimum 8 characters"
+                            required>
+                    </p>
+
+                    <p>
+                        <label for="confirm-password">
+                            Confirm Password *
+                        </label>
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm-password"
+                            minlength="8"
+                            autocomplete="new-password"
+                            placeholder="Re-enter your password"
+                            required>
+                    </p>
+
+                </fieldset>
+
+                <!-- Terms -->
+                <fieldset>
+                    <legend>07. Terms and Conditions</legend>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            value="accepted"
+                            required>
+
+                        <label for="terms">
+                            I confirm that the information provided
+                            is accurate and agree to the registration terms.
+                        </label>
+                    </p>
+
+                </fieldset>
+
+                <!-- Buttons -->
+                <p>
+                    <button type="submit">Create Student Profile</button>
+
+                    <button type="reset">Reset Form</button>
+                </p>
+
+            </form>
+
+        </section>
+
+        <!-- Benefits -->
+        <section>
+            <h2>Why Join CampusConnect?</h2>
+
+            <ul class="benefits-list">
+                <li>Explore academic learning resources.</li>
+                <li>Discover technical workshops and events.</li>
+                <li>Learn about internship opportunities.</li>
+                <li>Develop technical and professional skills.</li>
+                <li>Support your academic and career growth.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 CampusConnect. All Rights Reserved.</p>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+</body>
+</html>

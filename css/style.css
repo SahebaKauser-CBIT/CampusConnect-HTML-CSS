@@ -1,0 +1,602 @@
+
+/* ==================================================
+   CAMPUSCONNECT - COMPLETE WEBSITE STYLESHEET
+   HTML5 + CSS3
+================================================== */
+
+/* 1. CSS VARIABLES */
+
+:root {
+    --primary: #173b67;
+    --secondary: #2563eb;
+    --accent: #06b6d4;
+    --background: #f4f7fb;
+    --surface: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --success: #16a34a;
+    --radius: 14px;
+    --shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+    --container: 1150px;
+}
+
+/* 2. RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* 3. GENERAL TYPOGRAPHY */
+
+h1, h2, h3, h4 {
+    line-height: 1.3;
+    color: var(--primary);
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 22px;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    color: var(--secondary);
+}
+
+a:hover {
+    color: var(--primary);
+}
+
+/* 4. HEADER */
+
+header {
+    background: linear-gradient(
+        135deg,
+        #102a43,
+        #173b67,
+        #2563eb
+    );
+    color: white;
+    padding: 35px 5% 25px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    color: white;
+    font-size: 2.8rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dbeafe;
+    font-size: 1.05rem;
+}
+
+/* 5. NAVIGATION */
+
+nav {
+    margin-top: 25px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    list-style: none;
+}
+
+nav ul li a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 11px 18px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a:focus-visible {
+    background: white;
+    color: var(--primary);
+    transform: translateY(-3px);
+}
+
+/* 6. MAIN CONTAINER */
+
+main {
+    max-width: var(--container);
+    width: 92%;
+    margin: 35px auto;
+}
+
+/* 7. GENERAL SECTIONS */
+
+main section {
+    background: var(--surface);
+    padding: 30px;
+    margin-bottom: 28px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+main section > h2 {
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+/* 8. HOMEPAGE HERO */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #dbeafe,
+        #ecfeff
+    );
+    padding: 75px 40px;
+    text-align: center;
+    border: 1px solid #dbeafe;
+}
+
+.hero h2 {
+    font-size: 2.7rem;
+    margin-bottom: 20px;
+    border: none;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    font-size: 1.15rem;
+    color: #475569;
+    line-height: 1.9;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 28px;
+    background: var(--secondary);
+    color: white;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.hero-button.secondary {
+    background: white;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+}
+
+.hero-button.secondary:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* 9. FEATURE CARDS */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+    border-color: var(--secondary);
+}
+
+.feature-card h3 {
+    color: var(--primary);
+}
+
+.feature-card p {
+    color: var(--muted);
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* 10. WHY CHOOSE US */
+
+.benefits-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.benefits-list li {
+    background: #eff6ff;
+    border-left: 4px solid var(--secondary);
+    padding: 15px 18px;
+    border-radius: 8px;
+}
+
+/* 11. CALL TO ACTION */
+
+.cta-section {
+    background: linear-gradient(
+        135deg,
+        #173b67,
+        #2563eb
+    );
+    color: white;
+    text-align: center;
+}
+
+.cta-section h2 {
+    color: white;
+    border-color: #67e8f9;
+}
+
+.cta-section p {
+    color: #dbeafe;
+}
+
+.cta-section .hero-button {
+    background: white;
+    color: var(--primary);
+}
+
+/* 12. GENERAL ARTICLE CARDS */
+
+article {
+    background: #f8fafc;
+    padding: 22px;
+    margin: 18px 0;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+article:hover {
+    box-shadow: var(--shadow);
+}
+
+/* 13. LINKS AND BUTTONS */
+
+button,
+input[type="submit"],
+input[type="reset"] {
+    background: var(--secondary);
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background: var(--primary);
+}
+
+/* 14. LISTS */
+
+main ul,
+main ol {
+    padding-left: 25px;
+    margin-bottom: 18px;
+}
+
+main li {
+    margin-bottom: 9px;
+}
+
+/* 15. TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+}
+
+th, td {
+    border: 1px solid var(--border);
+    padding: 13px;
+    text-align: left;
+}
+
+th {
+    background: var(--primary);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+/* 16. FORMS */
+
+form {
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+label {
+    display: block;
+    margin: 14px 0 7px;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="reset"]),
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--secondary);
+    border-color: var(--secondary);
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* 17. FOOTER */
+
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 45px;
+}
+
+footer p {
+    margin-bottom: 8px;
+    color: #dbeafe;
+}
+
+footer a {
+    color: #67e8f9;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* 18. RESPONSIVE DESIGN - TABLETS */
+
+@media (max-width: 900px) {
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero h2 {
+        font-size: 2.2rem;
+    }
+}
+
+/* 19. RESPONSIVE DESIGN - MOBILE */
+
+@media (max-width: 600px) {
+    header {
+        padding: 25px 4%;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav ul li {
+        width: 100%;
+    }
+
+    nav ul li a {
+        display: block;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    main section {
+        padding: 22px 18px;
+    }
+
+    .hero {
+        padding: 40px 18px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-list {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+/* 20. ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* Contact Form Alignment */
+
+.contact-form {
+    width: 100%;
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+.contact-fieldset {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    background-color: var(--surface);
+}
+
+.contact-fieldset legend {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--primary);
+    padding: 0 12px;
+    text-align: center;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    background-color: white;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--secondary);
+    border-color: var(--secondary);
+}
+
+.form-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.form-buttons button {
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .contact-fieldset {
+        padding: 18px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons button {
+        width: 100%;
+    }
+}
+    
